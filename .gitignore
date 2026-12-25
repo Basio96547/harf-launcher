@@ -1,0 +1,22 @@
+# مفاتيح التوقيع والأسرار: لا تُرفع أبدًا
+*.keystore
+*.jks
+*.p12
+*.pem
+keystore.properties
+signing.properties
+local.properties
+.env*
+google-services.json
+
+# مخرجات البناء والأدوات
+.gradle/
+build/
+.kotlin/
+.idea/
+*.iml
+.cxx/
+captures/
+*.apk
+*.aab
+.DS_Store
