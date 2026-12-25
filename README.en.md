@@ -1,14 +1,14 @@
 # Harf: an Arabic-first Android launcher with liquid glass
 
-**Harf** (حرف, "letter") is an Android home screen designed for Arabic from the start: right-to-left layout, clear Arabic type, and liquid glass that bends what is behind it at the edges and lights up under your finger. It was built first to replace the Samsung One UI home screen.
+**Harf** (حرف, "letter") is an Android home screen designed for Arabic from the start: right-to-left layout, clear Arabic type, and liquid glass that bends what is behind it at the edges. It was built first to replace the Samsung One UI home screen.
 
 [العربية](README.md)
 
-> **Status:** in development, tested on a Samsung Galaxy S21 5G running One UI 7. Code and screenshots are being added here as they are ready.
+> **Status:** in development. Builds are tested on an Android 15 emulator, and the first target phone is a Samsung Galaxy S21 5G running One UI 7. The code has not been uploaded yet; it will be added here with screenshots.
 
 ## Which phones does Harf run on?
 
-Android 15 or newer. The test device is a Galaxy S21 5G. On other phones some parts may behave differently, mainly anything related to the notification panel.
+Android 15 or newer. Harf is designed first for the Galaxy S21 5G. On other phones some parts may behave differently, mainly anything related to the notification panel.
 
 ## Does Harf need root?
 
@@ -16,9 +16,11 @@ No. The home screen works like any other launcher. Parts that go beyond what And
 
 ## How does the liquid glass work?
 
-The glass is an AGSL shader that runs on the GPU. A lens along the edge of each card pulls the content behind it inward, the centre stays clear, and a thin line of light sits in two opposite corners. When something bright passes behind text, only the area behind the text is toned down, so it stays readable.
+The glass is an AGSL shader that runs on the GPU. A lens along the edge of each card pulls the content behind it inward, the centre stays clear, and a thin line of light runs along the rim.
 
-The lens equation is adapted from [Backdrop](https://github.com/Kyant0/AndroidLiquidGlass) by Kyant, licensed under Apache 2.0.
+A clearer version is being prepared for a later release: glass that lights up and stretches under your finger, and tones down only what is bright behind text so it stays readable.
+
+The lens equation in that version is adapted from [Backdrop](https://github.com/Kyant0/AndroidLiquidGlass) by Kyant, licensed under Apache 2.0.
 
 ## What is it built with?
 
