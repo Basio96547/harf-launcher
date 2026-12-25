@@ -24,6 +24,10 @@ The lens equation is adapted from [Backdrop](https://github.com/Kyant0/AndroidLi
 
 Kotlin and Jetpack Compose. Text is set in IBM Plex Sans Arabic and the clock in Rakkas, both under the SIL Open Font License.
 
+## Can I use the code?
+
+Yes. Harf is open source under the [GPL-3.0](LICENSE): use it, change it and share it. If you publish a modified version, publish its source under the same license. Parts taken from other projects keep their own licenses, listed in [THIRD_PARTY.md](THIRD_PARTY.md).
+
 ## Found a bug or have an idea?
 
 Open an [issue](https://github.com/Basio96547/harf-launcher/issues) with your phone model, Android version and what happened. A short screen recording helps a lot.
